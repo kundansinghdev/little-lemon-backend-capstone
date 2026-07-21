@@ -303,15 +303,6 @@ OK
 
 ---
 
-## 🖼 Screenshots
-
-*(Place screenshot images of web application, API responses, and Insomnia test runs here)*
-
-- **Homepage UI**: `docs/screenshots/homepage.png`
-- **Menu API Endpoint**: `docs/screenshots/menu_api.png`
-- **Insomnia Test Execution**: `docs/screenshots/insomnia_tests.png`
-
----
 
 ## 👤 Author
 
