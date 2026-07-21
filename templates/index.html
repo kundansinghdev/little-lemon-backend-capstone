@@ -1,0 +1,164 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Little Lemon Restaurant - Authentic Mediterranean Bistro serving fresh local dishes with modern flair. Reserve your table online today.">
+    <title>Little Lemon | Authentic Mediterranean Restaurant & Bistro</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700&family=Markazi+Text:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar" id="main-header">
+        <div class="container nav-container">
+            <a href="/" class="brand-logo">
+                <img src="{% static 'img/logo.png' %}" alt="Little Lemon Logo" class="logo-img" onerror="this.src='https://raw.githubusercontent.com/Meta-Front-End-Developer-PC/capstone/main/src/assets/Logo.svg'">
+                <span class="brand-text">Little Lemon</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#reservations" class="nav-link btn-cta">Book a Table</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title">Little Lemon</h1>
+                    <h2 class="hero-subtitle">Chicago</h2>
+                    <p class="hero-description">
+                        We are a family-owned Mediterranean restaurant, focused on traditional recipes served with a modern twist. Enjoy crafted cocktails, stone-baked dishes, and handcrafted desserts.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#reservations" class="btn btn-primary" id="book-table-btn">Reserve a Table</a>
+                        <a href="/api/menu/" class="btn btn-secondary" id="explore-api-btn">Explore Menu API</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-card-badge">🍋 Fresh Ingredients</div>
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="Little Lemon Special Dish" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Specials Section -->
+        <section class="specials" id="menu">
+            <div class="container">
+                <div class="section-header">
+                    <h2>This Week's Specials!</h2>
+                    <a href="/api/menu/" class="btn btn-outline">Online Menu API</a>
+                </div>
+                <div class="cards-grid">
+                    <!-- Card 1 -->
+                    <article class="card" id="menu-item-1">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80" alt="Greek Salad">
+                        </div>
+                        <div class="card-body">
+                            <div class="card-header-row">
+                                <h3 class="card-title">Greek Salad</h3>
+                                <span class="card-price">$12.99</span>
+                            </div>
+                            <p class="card-text">
+                                The famous Greek salad of crispy romaine, onions, Kalamata olives, and our authentic Chicago feta cheese.
+                            </p>
+                            <a href="/api/menu/1/" class="card-link">API Spec &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="card" id="menu-item-2">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&fit=crop&w=600&q=80" alt="Bruschetta">
+                        </div>
+                        <div class="card-body">
+                            <div class="card-header-row">
+                                <h3 class="card-title">Bruschetta</h3>
+                                <span class="card-price">$8.99</span>
+                            </div>
+                            <p class="card-text">
+                                Our Bruschetta is made from grilled sourdough bread that has been rubbed with garlic and seasoned with olive oil and salt.
+                            </p>
+                            <a href="/api/menu/2/" class="card-link">API Spec &rarr;</a>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="card" id="menu-item-3">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80" alt="Lemon Dessert">
+                        </div>
+                        <div class="card-body">
+                            <div class="card-header-row">
+                                <h3 class="card-title">Lemon Dessert</h3>
+                                <span class="card-price">$5.00</span>
+                            </div>
+                            <p class="card-text">
+                                This comes straight from grandma's recipe book, every single ingredient has been sourced and is as authentic as can be imagined.
+                            </p>
+                            <a href="/api/menu/3/" class="card-link">API Spec &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservations CTA -->
+        <section class="reservations-cta" id="reservations">
+            <div class="container cta-box">
+                <div class="cta-content">
+                    <h2>Book a Table at Little Lemon</h2>
+                    <p>Reserve your dining experience online. Managed securely via our Django REST Booking API.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="/api/bookings/" class="btn btn-primary" id="view-bookings-api">View Bookings API</a>
+                    <a href="/api/registration/" class="btn btn-secondary" id="register-api">Register Account</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <h3>Little Lemon</h3>
+                <p>Authentic Mediterranean Bistro & Catering Services.</p>
+                <p class="copyright">&copy; 2026 Little Lemon. Meta Back-End Capstone Project.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#reservations">Reservations</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>API Endpoints</h4>
+                <ul>
+                    <li><a href="/api/menu/">/api/menu/</a></li>
+                    <li><a href="/api/bookings/">/api/bookings/</a></li>
+                    <li><a href="/api/registration/">/api/registration/</a></li>
+                    <li><a href="/api/token/">/api/token/</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
